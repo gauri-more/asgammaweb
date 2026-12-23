@@ -300,6 +300,9 @@ importers:
       '@asgamma/design-system-lit':
         specifier: workspace:^
         version: link:../web-components
+      tslib:
+        specifier: 'catalog:'
+        version: 2.9.1
     devDependencies:
       ng-packagr:
         specifier: 'catalog:'

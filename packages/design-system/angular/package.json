@@ -16,7 +16,8 @@
     "@angular/core": "catalog:"
   },
   "dependencies": {
-    "@asgamma/design-system-lit": "workspace:^"
+    "@asgamma/design-system-lit": "workspace:^",
+    "tslib": "catalog:"
   },
   "devDependencies": {
     "ng-packagr": "catalog:",

@@ -6,7 +6,8 @@
     "dev": "pnpm --filter @asgamma/web start",
     "build": "pnpm -r --if-present build",
     "build:web": "pnpm --filter @asgamma/design-system-angular... build && pnpm --filter @asgamma/web build",
-    "build:design-system": "pnpm --filter \"@asgamma/design-system-*\" -r --if-present build"
+    "build:design-system": "pnpm --filter \"@asgamma/design-system-*\" -r --if-present build",
+    "clean": "node scripts/clean.mjs"
   },
   "dependencies": {
     "@asgamma/design-system-angular": "workspace:*",
