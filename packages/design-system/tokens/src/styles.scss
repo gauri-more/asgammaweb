@@ -1,0 +1,6 @@
+@use './theme';
+
+::selection {
+  background: var(--gm-color-accent);
+  color: var(--gm-color-on-accent);
+}

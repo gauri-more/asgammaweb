@@ -1,25 +1,25 @@
 {
     "version": 1,
     "projects": {
-        "asgamma-web": {
+        "web": {
             "projectType": "application",
-            "root": "",
-            "sourceRoot": "src",
+            "root": "apps/web",
+            "sourceRoot": "apps/web/src",
             "prefix": "gm",
             "architect": {
                 "build": {
                     "builder": "@angular/build:application",
                     "options": {
-                        "browser": "src/main.ts",
-                        "tsConfig": "tsconfig.json",
-                        "index": "src/index.html",
+                        "browser": "apps/web/src/main.ts",
+                        "tsConfig": "apps/web/tsconfig.app.json",
+                        "index": "apps/web/src/index.html",
                         "styles": [
-                            "src/styles.scss"
+                            "apps/web/src/styles.scss"
                         ],
                         "assets": [
                             {
                                 "glob": "**/*",
-                                "input": "public"
+                                "input": "apps/web/public"
                             }
                         ]
                     },
@@ -37,7 +37,13 @@
                 "serve": {
                     "builder": "@angular/build:dev-server",
                     "options": {
-                        "buildTarget": "asgamma-web:build:development"
+                        "buildTarget": "web:build:development",
+                        "prebundle": {
+                            "exclude": [
+                                "@asgamma/design-system-angular",
+                                "@asgamma/design-system-lit"
+                            ]
+                        }
                     }
                 }
             }

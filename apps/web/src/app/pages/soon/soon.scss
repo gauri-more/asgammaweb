@@ -1,0 +1,15 @@
+section {
+  min-height: 60vh;
+  padding-block: 5rem;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+section > p:not(.eyebrow) {
+  max-width: 38rem;
+  margin-bottom: 1.5rem;
+  color: var(--gm-color-muted);
+}

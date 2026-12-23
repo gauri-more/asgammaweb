@@ -1,0 +1,28 @@
+{
+  "name": "@asgamma/design-system-angular",
+  "version": "0.1.0",
+  "files": ["dist"],
+  "sideEffects": ["**/*.js"],
+  "module": "./dist/fesm2022/asgamma-design-system-angular.mjs",
+  "typings": "./dist/types/asgamma-design-system-angular.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/asgamma-design-system-angular.d.ts",
+      "import": "./dist/fesm2022/asgamma-design-system-angular.mjs"
+    }
+  },
+  "peerDependencies": {
+    "@angular/common": "catalog:",
+    "@angular/core": "catalog:"
+  },
+  "dependencies": {
+    "@asgamma/design-system-lit": "workspace:^"
+  },
+  "devDependencies": {
+    "ng-packagr": "catalog:",
+    "typescript": "catalog:"
+  },
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json"
+  }
+}

@@ -1,0 +1,27 @@
+packages:
+  - apps/*
+  - packages/design-system/*
+
+allowBuilds:
+  "@parcel/watcher": false
+  esbuild: true
+  lmdb: false
+  msgpackr-extract: false
+
+catalog:
+  "@angular/build": "~22.3.0"
+  "@angular/cli": "~22.3.0"
+  "@angular/common": "~22.3.0"
+  "@angular/compiler": "~22.3.0"
+  "@angular/compiler-cli": "~22.3.0"
+  "@angular/core": "~22.3.0"
+  "@angular/platform-browser": "~22.3.0"
+  "@angular/router": "~22.3.0"
+  "@lit/react": "^1.0.8"
+  "@types/react": "^19.3.0"
+  lit: "^3.3.3"
+  ng-packagr: "~22.3.0"
+  react: "^19.3.1"
+  rxjs: "~7.8.0"
+  tslib: "^2.8.0"
+  typescript: "~6.0.0"

@@ -1,0 +1,19 @@
+{
+  "name": "@asgamma/web",
+  "private": true,
+  "scripts": {
+    "start": "pnpm --filter @asgamma/design-system-angular... build && ng serve web",
+    "build": "ng build web"
+  },
+  "dependencies": {
+    "@angular/common": "catalog:",
+    "@angular/compiler": "catalog:",
+    "@angular/core": "catalog:",
+    "@angular/platform-browser": "catalog:",
+    "@angular/router": "catalog:",
+    "@asgamma/design-system-angular": "workspace:*",
+    "@asgamma/design-tokens": "workspace:*",
+    "rxjs": "catalog:",
+    "tslib": "catalog:"
+  }
+}

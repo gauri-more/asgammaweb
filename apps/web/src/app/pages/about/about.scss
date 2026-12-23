@@ -1,0 +1,104 @@
+.page-intro {
+  padding-block: clamp(4rem, 9vw, 7rem);
+  background:
+    radial-gradient(ellipse at 85% 10%, var(--gm-color-hero-glow), transparent 42%),
+    var(--gm-color-background);
+}
+
+h1 {
+  max-width: 15ch;
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.75rem, 6vw, 5rem);
+  letter-spacing: -0.06em;
+}
+
+.intro-copy {
+  max-width: 42rem;
+  margin: 0;
+  color: var(--gm-color-muted);
+  font-size: 1.1rem;
+}
+
+.founder-section {
+  padding-block: clamp(4rem, 8vw, 6.5rem);
+  background: var(--gm-color-surface);
+}
+
+.founder-layout {
+  display: grid;
+  align-items: center;
+  gap: clamp(2rem, 7vw, 6rem);
+  grid-template-columns: minmax(12rem, 0.65fr) minmax(0, 1.35fr);
+}
+
+.founder-mark {
+  display: grid;
+  width: min(100%, 17rem);
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid var(--gm-color-border);
+  border-radius: var(--gm-radius-lg);
+  background:
+    radial-gradient(circle at 30% 25%, var(--gm-color-hero-glow), transparent 55%),
+    var(--gm-color-surface-raised);
+  color: var(--gm-color-accent);
+  font: 700 clamp(3rem, 8vw, 5rem)/1 var(--gm-font-display);
+  letter-spacing: -0.08em;
+}
+
+.founder-copy {
+  max-width: 42rem;
+}
+
+.founder-copy h2,
+.focus-section h2 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.045em;
+}
+
+.founder-role {
+  margin-bottom: 1rem;
+  color: var(--gm-color-accent);
+  font-weight: 700;
+}
+
+.founder-copy > p:not(.eyebrow, .founder-role) {
+  margin-bottom: 1.5rem;
+  color: var(--gm-color-muted);
+}
+
+.focus-section {
+  padding-block: clamp(4rem, 8vw, 6rem);
+}
+
+.focus-section h2 {
+  max-width: 20ch;
+  margin-bottom: 2rem;
+}
+
+.focus-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.focus-list span {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--gm-color-border);
+  border-radius: 999px;
+  color: var(--gm-color-muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+@media (max-width: 650px) {
+  .founder-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-mark {
+    width: 9rem;
+    border-radius: var(--gm-radius-md);
+  }
+}

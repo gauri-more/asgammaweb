@@ -1,0 +1,9 @@
+{
+  "name": "@asgamma/design-tokens",
+  "version": "0.1.0",
+  "files": ["src"],
+  "exports": {
+    "./styles.scss": "./src/styles.scss"
+  },
+  "sass": "./src/styles.scss"
+}

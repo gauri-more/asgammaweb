@@ -1,0 +1,112 @@
+.page-intro {
+  padding-block: clamp(4rem, 9vw, 7rem);
+  background:
+    radial-gradient(ellipse at 85% 10%, var(--gm-color-hero-glow), transparent 42%),
+    var(--gm-color-background);
+}
+
+h1 {
+  max-width: 15ch;
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.75rem, 6vw, 5rem);
+  letter-spacing: -0.06em;
+}
+
+.intro-copy {
+  max-width: 42rem;
+  margin: 0;
+  color: var(--gm-color-muted);
+  font-size: 1.1rem;
+}
+
+.contact-section {
+  padding-block: clamp(4rem, 8vw, 6.5rem);
+  background: var(--gm-color-surface);
+}
+
+.contact-layout {
+  display: grid;
+  align-items: start;
+  gap: clamp(2rem, 7vw, 6rem);
+  grid-template-columns: minmax(0, 0.8fr) minmax(20rem, 1.2fr);
+}
+
+.contact-copy {
+  max-width: 30rem;
+}
+
+.contact-copy h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.045em;
+}
+
+.contact-copy > p:not(.eyebrow) {
+  color: var(--gm-color-muted);
+}
+
+.contact-form-card {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--gm-color-border);
+  border-radius: var(--gm-radius-md);
+  background: var(--gm-color-background);
+  box-shadow: var(--gm-shadow-card);
+}
+
+.form-notice {
+  margin-bottom: 1.5rem;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--gm-color-accent);
+  background: var(--gm-color-accent-soft);
+  color: var(--gm-color-text);
+  font-size: 0.9rem;
+}
+
+fieldset {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  margin-bottom: 0.9rem;
+  font: 700 1.1rem var(--gm-font-display);
+}
+
+label {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--gm-color-border);
+  border-radius: var(--gm-radius-sm);
+  background: var(--gm-color-surface);
+  color: var(--gm-color-text);
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+fieldset:disabled {
+  opacity: 0.72;
+}
+
+button {
+  justify-self: start;
+  margin-top: 0.6rem;
+}
+
+@media (max-width: 760px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}

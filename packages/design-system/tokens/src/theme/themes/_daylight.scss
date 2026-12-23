@@ -1,0 +1,17 @@
+[data-theme='daylight'],
+[data-theme='light'] {
+  color-scheme: light;
+  --gm-color-background: #f5f8ff;
+  --gm-color-surface: #fff;
+  --gm-color-surface-raised: #eaf0fb;
+  --gm-color-text: #031b4e;
+  --gm-color-muted: #4a5a7d;
+  --gm-color-border: #d5def0;
+  --gm-color-primary: #0a3a8c;
+  --gm-color-accent: #ff7a00;
+  --gm-color-accent-soft: #fff0e2;
+  --gm-color-on-accent: #1a0c00;
+  --gm-color-hero-glow: rgb(10 58 140 / 12%);
+  --gm-color-code: #edf2fb;
+  --gm-shadow-card: 0 1.25rem 3.5rem rgb(3 27 78 / 10%);
+}
